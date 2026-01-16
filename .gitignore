@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+client/build/
+server/dist/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+server/.env
+client/.env
+
+# Deployment files
+deploy.zip
+*.zip
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+iisnode/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test coverage
+coverage/
+
+# Misc
+*.orig
+.cache/
+server/eng.traineddata
+ClearTheDB.sql
